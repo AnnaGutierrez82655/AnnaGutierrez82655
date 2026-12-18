@@ -1,16 +1,29 @@
-## Hi there 👋
+# Sup, I'm AnnaGutierrez82655 🧠
 
-<!--
-**AnnaGutierrez82655/AnnaGutierrez82655** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Talk is cheap, show me the code. Software architect.
 
-Here are some ideas to get you started:
+> Learning by breaking. | AI engineer • conversational Finnish
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A few things about me
+
+- 🌱 Learning Bulgarian and Lithuanian
+- 🗣️ Learning Serbian & Hebrew
+- ⚡ Fun fact: I once fixed a bug by deleting code.
+- 📍 Based in Bilbao
+
+### Right now
+
+- 🔨 Building a small CLI tool
+- 📚 Learning Bash and Go
+
+### Daily drivers
+
+`Zig` · `Python & Flask` · `Rust` · `JavaScript` · `Swift & iOS` · `HTML & CSS`
+
+### Off-screen
+
+Loves origami. Happiest with a coffee and a blank page.
+
+---
+
+_Simplicity is prerequisite for reliability. — Edsger W. Dijkstra_
